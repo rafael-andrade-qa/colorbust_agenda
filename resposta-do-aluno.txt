@@ -1,0 +1,13 @@
+Neste trabalho desenvolvi um aplicativo em Flutter com o objetivo de organizar tarefas diárias de forma simples, visual e funcional. A proposta foi criar uma aplicação com tela de login/cadastro, calendário e lista de tarefas, permitindo ao usuário adicionar, remover e marcar tarefas como concluídas.
+
+Link do repositório no GitHub: [COLE AQUI O LINK DO SEU REPOSITÓRIO]
+
+Para o desenvolvimento, pensei em uma interface mais criativa e diferente dos layouts mais comuns, utilizando cores vibrantes, contraste forte e elementos arredondados para deixar a experiência mais moderna e visualmente marcante. A ideia foi fazer um aplicativo com identidade própria, sem ficar com aparência genérica.
+
+Na estrutura do código, organizei a aplicação em telas separadas para facilitar o entendimento e a manutenção. A navegação entre as páginas foi feita de forma simples, pensando em uma implementação objetiva e funcional. A tela inicial permite o login e o cadastro do usuário. Depois disso, o usuário pode acessar a tela de calendário, selecionar uma data e visualizar as tarefas relacionadas àquele dia.
+
+As tarefas adicionadas ficam salvas em uma lista associada à data selecionada. Quando uma nova tarefa é criada, ela entra automaticamente como não concluída, seguindo o requisito da atividade. Também implementei a opção de remover tarefas e marcar como concluídas posteriormente. Além disso, organizei a exibição das tarefas para que as pendentes apareçam primeiro e, em seguida, as concluídas. Dentro desses grupos, a ordenação é feita em ordem alfabética.
+
+Durante o desenvolvimento, utilizei estruturas básicas e importantes do Flutter, como widgets para montagem da interface, campos de texto para entrada de dados, botões para ações do usuário, listas para exibição das tarefas e caixas de diálogo para adicionar novas tarefas. Também foi necessário utilizar lógica condicional para separar tarefas concluídas e pendentes, além de ordenação para respeitar as regras pedidas no enunciado.
+
+De modo geral, este projeto foi importante para praticar conceitos de construção de interface, navegação entre telas, manipulação de listas e organização lógica de dados no Flutter. Busquei desenvolver uma solução funcional, clara e visualmente diferenciada, atendendo aos requisitos solicitados na atividade.
